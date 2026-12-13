@@ -31,7 +31,7 @@ I build local-first AI tools for the Mac and take language models apart to see w
 
 ## Research
 
-- **[Refusal features in Qwen2.5](https://github.com/rathodkunj2005/refusal-feature-interp)**: amplifying one sparse feature family raised refusal of unsafe prompts from 0.80 to 0.85. Suppressing the top over-refusal family did not make the model more helpful.
+- **[Refusal features in Qwen2.5](https://github.com/rathodkunj2005/refusal-feature-interp)**: some sparse features track refusal, but turning them up or down did not control it. Refusal of unsafe prompts stayed at 0.80 on 20 held-out prompts.
 - **[MEMROT](https://github.com/rathodkunj2005/memrot)**: what breaks inside Gemma-2-2B when it has to find a memory in a filling context window. One model, one seed so far.
 - **Video Mind Palace**: an embodied question-answering agent that queries video directly instead of building a scene graph. 31–57% less inference time per query, at some cost in accuracy.
 
